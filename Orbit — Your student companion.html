@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)file:///C:/Users/ADMIN/Desktop/SMART%20STUDENT/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Orbit — Your student companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Orbit — Your student companion_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Orbit — Your student companion_files/styles.css">
+  <script src="./Orbit — Your student companion_files/app.js" defer=""></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="file:///C:/Users/ADMIN/Desktop/SMART%20STUDENT/index.html#" aria-label="Orbit home">
+        <span class="brand-mark">o</span><span>orbit<span class="brand-period">.</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link" data-view="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
+        <button class="nav-link" data-view="planner"><span class="nav-icon">◷</span>Study planner</button>
+        <button class="nav-link" data-view="tasks"><span class="nav-icon">☷</span>To-do list</button>
+        <button class="nav-link" data-view="calendar"><span class="nav-icon">▦</span>Calendar</button>
+        <button class="nav-link" data-view="assistant"><span class="nav-icon">✳</span>Study assistant<span class="nav-new">AI</span></button>
+        <button class="nav-link active" data-view="progress"><span class="nav-icon">◔</span>Progress</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <div class="tip-icon">✦</div>
+          <strong>Small steps add up.</strong>
+          <p>Show up for a little today. Your future self will thank you.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">S</div>
+          <div><strong>Student</strong><span>Your personal space</span></div>
+          <span class="profile-dots">···</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">My workspace <span>/</span> <strong id="current-page">Progress</strong></div>
+        <div class="topbar-actions">
+          <button class="icon-button notification-button" id="reminder-button" title="Enable browser reminders" aria-label="Enable browser reminders">♧<span class="notification-dot"></span></button>
+          <div class="top-avatar">S</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="view" id="view-dashboard">
+          <div class="welcome-row">
+            <div><div class="eyebrow" id="today-label">SUNDAY, NOVEMBER 29</div><h1>A little progress,<br class="mobile-break"> every day <span class="wave">✦</span></h1><p class="subtitle">Your space to plan, focus, and feel good about what you’ve done.</p></div>
+            <button class="button button-primary" data-go="tasks"><span>＋</span> Add a task</button>
+          </div>
+          <div class="dashboard-grid">
+            <article class="card focus-card">
+              <div class="card-heading"><div><span class="section-kicker">YOUR DAY</span><h2>Today at a glance</h2></div><span class="date-pill" id="today-pill">Nov 29</span></div>
+              <div class="stats-row">
+                <div class="stat"><span class="stat-icon lavender">☷</span><div><strong id="stat-tasks">1</strong><span>tasks to do</span></div></div>
+                <div class="stat"><span class="stat-icon mint">◷</span><div><strong id="stat-study">2h</strong><span>planned to study</span></div></div>
+                <div class="stat"><span class="stat-icon peach">✓</span><div><strong id="stat-done">4</strong><span>tasks completed</span></div></div>
+              </div>
+              <div class="today-heading"><h3>Coming up</h3><button class="text-button" data-go="calendar">See calendar <span>→</span></button></div>
+              <div id="dashboard-agenda" class="agenda-list"><div class="agenda-item"><span class="agenda-time">4:00 PM</span><span class="agenda-indicator study"></span><div class="agenda-copy"><strong>undefined</strong><span>Study session</span></div></div><div class="agenda-item"><span class="agenda-time">All day</span><span class="agenda-indicator "></span><div class="agenda-copy"><strong>Review lecture notes</strong><span>Academic · Due Today</span></div></div></div>
+            </article>
+            <article class="card week-card">
+              <div class="card-heading"><div><span class="section-kicker">A QUICK CHECK-IN</span><h2>This week</h2></div><span class="week-sparkle">✳</span></div>
+              <div class="week-progress"><div class="progress-ring" id="week-ring" style="background: conic-gradient(var(--purple) 67%, #eeecf5 67%);"><div><strong id="week-percent">67%</strong><span>complete</span></div></div></div>
+              <p class="week-caption" id="week-caption">Every checked-off task is a win.</p>
+              <div class="week-counts"><span><i class="legend-dot done-dot"></i><b id="week-done">2</b> done</span><span><i class="legend-dot todo-dot"></i><b id="week-left">1</b> left</span></div>
+              <button class="button button-soft full-button" data-go="progress">View my progress <span>→</span></button>
+            </article>
+          </div>
+          <div class="lower-grid">
+            <article class="card tasks-card">
+              <div class="card-heading"><div><span class="section-kicker">STAY ON TRACK</span><h2>Coming up next</h2></div><button class="text-button" data-go="tasks">All tasks <span>→</span></button></div>
+              <div id="dashboard-tasks" class="task-list"><div class="task-row ">
+    <button class="check-button " data-complete="mx1hszd8-ogolpz" aria-label="Mark complete"></button>
+    <div class="task-row-copy"><strong>Review lecture notes</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot high"></i> high priority</span></div>
+    <span class="task-due">Today</span>
+  </div><div class="task-row ">
+    <button class="check-button " data-complete="mx1xxv01-cg93ga" aria-label="Mark complete"></button>
+    <div class="task-row-copy"><strong>make a report</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot medium"></i> medium priority</span></div>
+    <span class="task-due">Nov 30</span>
+  </div><div class="task-row ">
+    <button class="check-button " data-complete="mx1hszdb-oxvq81" aria-label="Mark complete"></button>
+    <div class="task-row-copy"><strong>Submit history essay</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot high"></i> high priority</span></div>
+    <span class="task-due">Dec 2</span>
+  </div></div>
+            </article>
+            <article class="assistant-promo">
+              <div class="promo-orbit orbit-one"></div><div class="promo-orbit orbit-two"></div>
+              <div class="promo-content"><span class="promo-chip">✳ YOUR STUDY SIDEKICK</span><h2>Not sure where<br>to start?</h2><p>Get a plan that fits your deadlines and the time you have.</p><button class="button button-white" data-go="assistant">Make me a study plan <span>→</span></button></div>
+              <div class="promo-star">✦</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-planner">
+          <div class="page-heading"><div><span class="section-kicker">MAKE TIME FOR WHAT MATTERS</span><h1>Study planner</h1><p class="subtitle">Build a study routine that works for you.</p></div></div>
+          <div class="page-grid">
+            <article class="card form-card"><div class="card-heading"><div><h2>Plan a study session</h2><p class="card-description">A little structure goes a long way.</p></div><span class="form-icon lavender">◷</span></div>
+              <form id="study-form" class="stack-form">
+                <label>What are you studying?<input name="subject" required="" maxlength="70" placeholder="e.g. Biology — cell structure"></label>
+                <div class="form-row"><label>Date<input type="date" name="date" required=""></label><label>Start time<input type="time" name="start" required=""></label></div>
+                <div class="form-row"><label>End time<input type="time" name="end" required=""></label><label>Category<select name="category"><option value="academic">Academic</option><option value="personal">Personal</option></select></label></div>
+                <button class="button button-primary" type="submit">＋ Add to my planner</button>
+              </form>
+            </article>
+            <article class="card list-card"><div class="card-heading"><div><span class="section-kicker">YOUR ROUTINE</span><h2>Planned sessions</h2></div><span class="count-pill" id="session-count">2 sessions</span></div><div id="planner-list" class="agenda-list"><div class="agenda-item"><span class="agenda-time">Nov 29</span><span class="agenda-indicator study"></span><div class="agenda-copy"><strong>management</strong><span>4:00 PM – 6:00 PM · 120 min</span></div><button class="delete-button" data-delete-session="mx1hvaw4-rh3z76" aria-label="Remove management session">×</button></div><div class="agenda-item"><span class="agenda-time">Nov 30</span><span class="agenda-indicator study"></span><div class="agenda-copy"><strong>study management</strong><span>5:00 PM – 8:00 PM · 180 min</span></div><button class="delete-button" data-delete-session="mx1xz6i7-5gurj6" aria-label="Remove study management session">×</button></div></div></article>
+          </div>
+        </section>
+
+        <section class="view" id="view-tasks">
+          <div class="page-heading"><div><span class="section-kicker">ONE THING AT A TIME</span><h1>Your to-do list</h1><p class="subtitle">Keep schoolwork and life admin in one calm place.</p></div></div>
+          <article class="card form-card task-form-card"><div class="card-heading"><div><h2>Add something to your list</h2><p class="card-description">Big project or quick errand — it all belongs here.</p></div></div>
+            <form id="task-form" class="task-entry-form">
+              <label class="sr-only" for="task-title">Task name</label><input id="task-title" name="title" required="" maxlength="100" placeholder="What needs doing?">
+              <label class="sr-only" for="task-category">Category</label><select id="task-category" name="category"><option value="academic">Academic</option><option value="personal">Personal</option></select>
+              <label class="sr-only" for="task-due">Due date</label><input id="task-due" name="due" type="date" required="">
+              <label class="sr-only" for="task-priority">Priority</label><select id="task-priority" name="priority"><option value="medium">Medium priority</option><option value="high">High priority</option><option value="low">Low priority</option></select>
+              <button class="button button-primary" type="submit">＋ Add task</button>
+            </form>
+          </article>
+          <div class="list-toolbar"><div class="filter-tabs" id="task-filters"><button class="filter-tab active" data-filter="all">All tasks</button><button class="filter-tab" data-filter="academic">Academic</button><button class="filter-tab" data-filter="personal">Personal</button><button class="filter-tab" data-filter="completed">Completed</button></div><span id="task-total" class="muted-small">7 tasks</span></div>
+          <article class="card"><div id="task-list" class="full-task-list"><div class="task-row ">
+    <button class="check-button " data-complete="mx1hszd8-ogolpz" aria-label="Mark complete"></button>
+    <div class="task-row-copy"><strong>Review lecture notes</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot high"></i> high priority</span></div>
+    <span class="task-due">Today</span><button class="delete-button" data-delete-task="mx1hszd8-ogolpz" aria-label="Delete Review lecture notes" title="Delete task">×</button>
+  </div><div class="task-row ">
+    <button class="check-button " data-complete="mx1xxv01-cg93ga" aria-label="Mark complete"></button>
+    <div class="task-row-copy"><strong>make a report</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot medium"></i> medium priority</span></div>
+    <span class="task-due">Nov 30</span><button class="delete-button" data-delete-task="mx1xxv01-cg93ga" aria-label="Delete make a report" title="Delete task">×</button>
+  </div><div class="task-row ">
+    <button class="check-button " data-complete="mx1hszdb-oxvq81" aria-label="Mark complete"></button>
+    <div class="task-row-copy"><strong>Submit history essay</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot high"></i> high priority</span></div>
+    <span class="task-due">Dec 2</span><button class="delete-button" data-delete-task="mx1hszdb-oxvq81" aria-label="Delete Submit history essay" title="Delete task">×</button>
+  </div><div class="task-row completed">
+    <button class="check-button checked" data-complete="mx1htsrd-lbo9hx" aria-label="Mark incomplete">✓</button>
+    <div class="task-row-copy"><strong>prepare for quiz</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot medium"></i> medium priority</span></div>
+    <span class="task-due">Completed</span><button class="delete-button" data-delete-task="mx1htsrd-lbo9hx" aria-label="Delete prepare for quiz" title="Delete task">×</button>
+  </div><div class="task-row completed">
+    <button class="check-button checked" data-complete="mx1i2q2u-3zavv9" aria-label="Mark incomplete">✓</button>
+    <div class="task-row-copy"><strong>go out to meet friends</strong><span><span class="category-tag personal">Personal</span> <i class="priority-dot medium"></i> medium priority</span></div>
+    <span class="task-due">Completed</span><button class="delete-button" data-delete-task="mx1i2q2u-3zavv9" aria-label="Delete go out to meet friends" title="Delete task">×</button>
+  </div><div class="task-row completed">
+    <button class="check-button checked" data-complete="mx1hszda-hmfluf" aria-label="Mark incomplete">✓</button>
+    <div class="task-row-copy"><strong>Read chapter 4 for biology</strong><span><span class="category-tag ">Academic</span> <i class="priority-dot medium"></i> medium priority</span></div>
+    <span class="task-due">Completed</span><button class="delete-button" data-delete-task="mx1hszda-hmfluf" aria-label="Delete Read chapter 4 for biology" title="Delete task">×</button>
+  </div><div class="task-row completed">
+    <button class="check-button checked" data-complete="mx1hszdb-sx2ghr" aria-label="Mark incomplete">✓</button>
+    <div class="task-row-copy"><strong>Pick up groceries</strong><span><span class="category-tag personal">Personal</span> <i class="priority-dot low"></i> low priority</span></div>
+    <span class="task-due">Completed</span><button class="delete-button" data-delete-task="mx1hszdb-sx2ghr" aria-label="Delete Pick up groceries" title="Delete task">×</button>
+  </div></div></article>
+        </section>
+
+        <section class="view" id="view-calendar">
+          <div class="page-heading"><div><span class="section-kicker">EVERYTHING IN ITS PLACE</span><h1>Your calendar</h1><p class="subtitle">Classes, deadlines, study sessions, and life outside school.</p></div></div>
+          <div class="calendar-layout">
+            <article class="card calendar-card">
+              <div class="calendar-toolbar"><button class="icon-button" id="prev-month" aria-label="Previous month">‹</button><h2 id="calendar-month">December 2026</h2><button class="icon-button" id="next-month" aria-label="Next month">›</button><button class="text-button calendar-today" id="calendar-today">Today</button></div>
+              <div class="calendar-grid calendar-weekdays"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+              <div class="calendar-grid" id="calendar-days"><button class="calendar-day muted  " data-calendar-date="2026-11-30" aria-label="November 30, 2026, 3 events"><span class="day-number">30</span><span class="day-dots"><i class="day-dot "></i><i class="day-dot "></i><i class="day-dot study"></i></span></button><button class="calendar-day   " data-calendar-date="2026-12-01" aria-label="December 1, 2026, 1 events"><span class="day-number">1</span><span class="day-dots"><i class="day-dot "></i></span></button><button class="calendar-day   selected" data-calendar-date="2026-12-02" aria-label="December 2, 2026, 1 events"><span class="day-number">2</span><span class="day-dots"><i class="day-dot "></i></span></button><button class="calendar-day   " data-calendar-date="2026-12-03" aria-label="December 3, 2026"><span class="day-number">3</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-04" aria-label="December 4, 2026"><span class="day-number">4</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-05" aria-label="December 5, 2026"><span class="day-number">5</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-06" aria-label="December 6, 2026"><span class="day-number">6</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-07" aria-label="December 7, 2026"><span class="day-number">7</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-08" aria-label="December 8, 2026"><span class="day-number">8</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-09" aria-label="December 9, 2026"><span class="day-number">9</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-10" aria-label="December 10, 2026"><span class="day-number">10</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-11" aria-label="December 11, 2026"><span class="day-number">11</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-12" aria-label="December 12, 2026"><span class="day-number">12</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-13" aria-label="December 13, 2026"><span class="day-number">13</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-14" aria-label="December 14, 2026"><span class="day-number">14</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-15" aria-label="December 15, 2026"><span class="day-number">15</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-16" aria-label="December 16, 2026"><span class="day-number">16</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-17" aria-label="December 17, 2026"><span class="day-number">17</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-18" aria-label="December 18, 2026"><span class="day-number">18</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-19" aria-label="December 19, 2026"><span class="day-number">19</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-20" aria-label="December 20, 2026"><span class="day-number">20</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-21" aria-label="December 21, 2026"><span class="day-number">21</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-22" aria-label="December 22, 2026"><span class="day-number">22</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-23" aria-label="December 23, 2026"><span class="day-number">23</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-24" aria-label="December 24, 2026"><span class="day-number">24</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-25" aria-label="December 25, 2026"><span class="day-number">25</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-26" aria-label="December 26, 2026"><span class="day-number">26</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-27" aria-label="December 27, 2026"><span class="day-number">27</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-28" aria-label="December 28, 2026"><span class="day-number">28</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-29" aria-label="December 29, 2026"><span class="day-number">29</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-30" aria-label="December 30, 2026"><span class="day-number">30</span><span class="day-dots"></span></button><button class="calendar-day   " data-calendar-date="2026-12-31" aria-label="December 31, 2026"><span class="day-number">31</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-01" aria-label="January 1, 2027"><span class="day-number">1</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-02" aria-label="January 2, 2027"><span class="day-number">2</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-03" aria-label="January 3, 2027"><span class="day-number">3</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-04" aria-label="January 4, 2027"><span class="day-number">4</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-05" aria-label="January 5, 2027"><span class="day-number">5</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-06" aria-label="January 6, 2027"><span class="day-number">6</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-07" aria-label="January 7, 2027"><span class="day-number">7</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-08" aria-label="January 8, 2027"><span class="day-number">8</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-09" aria-label="January 9, 2027"><span class="day-number">9</span><span class="day-dots"></span></button><button class="calendar-day muted  " data-calendar-date="2027-01-10" aria-label="January 10, 2027"><span class="day-number">10</span><span class="day-dots"></span></button></div>
+              <div class="calendar-legend"><span><i class="legend-dot academic-dot"></i>Academic</span><span><i class="legend-dot personal-dot"></i>Personal</span><span><i class="legend-dot study-dot"></i>Study session</span></div>
+            </article>
+            <article class="card calendar-day-card"><div class="card-heading"><div><span class="section-kicker">YOUR SCHEDULE</span><h2 id="selected-date-label">Wednesday, December 2</h2></div></div><div id="calendar-agenda" class="agenda-list"><div class="agenda-item"><span class="agenda-time">All day</span><span class="agenda-indicator "></span><div class="agenda-copy"><strong>Submit history essay</strong><span>Academic · Due Wed, Dec 2</span></div></div></div>
+              <div class="event-form-wrap"><h3>Add a calendar event</h3><form id="event-form" class="stack-form compact-form"><label>Event name<input name="title" required="" maxlength="70" placeholder="e.g. Chemistry lecture"></label><div class="form-row"><label>Date<input name="date" type="date" required=""></label><label>Type<select name="category"><option value="academic">Academic</option><option value="personal">Personal</option></select></label></div><label>Time <span class="optional">(optional)</span><input name="time" type="time"></label><button class="button button-primary" type="submit">＋ Add event</button></form></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-assistant">
+          <div class="page-heading"><div><span class="section-kicker">A CLEARER WAY FORWARD</span><h1>Your study sidekick <span class="wave">✳</span></h1><p class="subtitle">A little help turning “too much to do” into “here’s what’s next.”</p></div></div>
+          <div class="assistant-layout">
+            <article class="card assistant-main"><div class="assistant-intro"><div class="assistant-icon">✳</div><div><span class="section-kicker">ORBIT STUDY ASSISTANT</span><h2>Let’s find your focus.</h2><p>I’ll look at your deadlines, priorities, and study sessions to suggest a realistic next step.</p></div></div>
+              <div class="assistant-actions"><button class="button button-primary" id="generate-plan">✦ Build my study plan</button><button class="button button-outline" id="prioritize-tasks">Prioritize my tasks</button></div>
+              <div id="assistant-output" class="assistant-output"><div class="recommendation"><h3>Sorted by urgency and priority</h3><div class="recommendation-item"><span class="recommendation-number">1</span><div><strong>Review lecture notes</strong><span>Due today — a good candidate for your next focus block.</span></div></div><div class="recommendation-item"><span class="recommendation-number">2</span><div><strong>Submit history essay</strong><span>High priority, due wed, dec 2.</span></div></div><div class="recommendation-item"><span class="recommendation-number">3</span><div><strong>make a report</strong><span>Due tomorrow — make a little progress today.</span></div></div></div></div>
+              <form class="assistant-question" id="assistant-form"><label class="sr-only" for="assistant-question">Ask for study help</label><input id="assistant-question" name="question" placeholder="Ask: “What should I work on today?”" required=""><button class="button button-primary" type="submit" aria-label="Ask the assistant">↑</button></form>
+              <p class="privacy-note">✦ Your schedule stays on this device. Recommendations are generated locally; no AI service or API key is connected.</p>
+            </article>
+            <aside class="card assistant-context"><span class="section-kicker">YOUR WORKLOAD</span><h2>At a glance</h2><div class="context-stat"><span>Open tasks</span><strong id="ai-open">3</strong></div><div class="context-stat"><span>High priority</span><strong id="ai-high">2</strong></div><div class="context-stat"><span>Study sessions this week</span><strong id="ai-sessions">1</strong></div><div class="context-tip"><span>✦</span><p>Short, focused sessions with breaks are often easier to stick with than a marathon.</p></div></aside>
+          </div>
+        </section>
+
+        <section class="view active" id="view-progress">
+          <div class="page-heading"><div><span class="section-kicker">NOTICE HOW FAR YOU’VE COME</span><h1>Your progress</h1><p class="subtitle">Every focused session and finished task is worth celebrating.</p></div></div>
+          <div class="progress-summary-grid">
+            <article class="card progress-highlight"><span class="section-kicker">TASKS COMPLETED</span><div class="big-number" id="progress-completed">4</div><p>in total — look at you go!</p><div class="highlight-decoration">✓</div></article>
+            <article class="card progress-stat-card"><span class="stat-icon lavender">◷</span><span class="section-kicker">STUDY TIME PLANNED</span><div class="mid-number" id="progress-hours">5h</div><p>Across your study sessions</p></article>
+            <article class="card progress-stat-card"><span class="stat-icon mint">✦</span><span class="section-kicker">THIS WEEK</span><div class="mid-number" id="progress-week">67%</div><p id="progress-week-subtitle">2 of 3 tasks completed this week</p></article>
+          </div>
+          <article class="card chart-card"><div class="card-heading"><div><span class="section-kicker">STEADY WINS</span><h2>Your last 7 days</h2></div><span class="chart-caption">Tasks completed each day</span></div><div id="progress-chart" class="bar-chart"><div class="bar-column"><span class="bar-value">0</span><div class="bar-track"><div class="bar-fill" style="height:3%"></div></div><span class="bar-day">Mon</span></div><div class="bar-column"><span class="bar-value">0</span><div class="bar-track"><div class="bar-fill" style="height:3%"></div></div><span class="bar-day">Tue</span></div><div class="bar-column"><span class="bar-value">0</span><div class="bar-track"><div class="bar-fill" style="height:3%"></div></div><span class="bar-day">Wed</span></div><div class="bar-column"><span class="bar-value">0</span><div class="bar-track"><div class="bar-fill" style="height:3%"></div></div><span class="bar-day">Thu</span></div><div class="bar-column"><span class="bar-value">0</span><div class="bar-track"><div class="bar-fill" style="height:3%"></div></div><span class="bar-day">Fri</span></div><div class="bar-column"><span class="bar-value">0</span><div class="bar-track"><div class="bar-fill" style="height:3%"></div></div><span class="bar-day">Sat</span></div><div class="bar-column"><span class="bar-value">4</span><div class="bar-track"><div class="bar-fill" style="height:100%"></div></div><span class="bar-day">Sun</span></div></div></article>
+          <article class="card category-progress"><div class="card-heading"><div><span class="section-kicker">A BALANCED VIEW</span><h2>School &amp; life</h2></div></div><div id="category-progress"><div class="category-line"><strong>Academic</strong><div class="category-track"><div class="category-fill " style="width:40%"></div></div><span class="category-count">2 / 5 done</span></div><div class="category-line"><strong>Personal</strong><div class="category-track"><div class="category-fill personal-fill" style="width:100%"></div></div><span class="category-count">2 / 2 done</span></div></div></article>
+        </section>
+
+        <footer class="app-footer">Made for your next little win <span>✦</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Event added to your calendar.</div>
+
+
+</body></html>
